@@ -18,7 +18,7 @@ Simple. Addictif. Communautaire.
 
 ---
 
-## 🌌 625+ personnages
+## 🌌 750+ personnages
 
 Le jeu rassemble des centaines de personnages issus de :
 
@@ -30,7 +30,7 @@ Le jeu rassemble des centaines de personnages issus de :
 - 📖 **Littérature** : Harry Potter, Le Seigneur des Anneaux, Sherlock...
 - 💎 **Comics** : Marvel, DC, indépendants...
 
-De nouveaux personnages sont ajoutés régulièrement. **Dernière mise à jour : 25/09/2026**
+De nouveaux personnages sont ajoutés régulièrement. **Dernière mise à jour : 12/12/2026**
 
 ---
 
