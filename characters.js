@@ -5180,4 +5180,179 @@ const CHARACTERS = [
   "id": "c740",
   "wiki": "Alexis Carrington"
 },
+{
+  "name": "Ken Kaneki",
+  "universe": "Tokyo Ghoul",
+  "media": "Anime/Manga",
+  "id": "c741",
+  "wiki": "Ken Kaneki"
+},
+{
+  "name": "Jack Frost",
+  "universe": "Les Cinq Légendes",
+  "media": "Films/Animation",
+  "id": "c742",
+  "wiki": "Jack Frost (Les Cinq Légendes)"
+},
+{
+  "name": "Susan Mayer",
+  "universe": "Desperate Housewives",
+  "media": "Séries",
+  "id": "c743",
+  "wiki": "Susan Mayer"
+},
+{
+  "name": "Béatrice Prior (Tris)",
+  "universe": "Divergente",
+  "media": "Films/Romans",
+  "id": "c744",
+  "wiki": "Béatrice Prior"
+},
+{
+  "name": "Maître Yoda",
+  "universe": "Star Wars",
+  "media": "Films",
+  "id": "c745",
+  "wiki": "Yoda"
+},
+{
+  "name": "Godzilla",
+  "universe": "Godzilla",
+  "media": "Films",
+  "id": "c746",
+  "wiki": "Godzilla"
+},
+{
+  "name": "Arthur Morgan",
+  "universe": "Red Dead Redemption 2",
+  "media": "Jeux vidéo",
+  "id": "c747",
+  "wiki": "Arthur Morgan"
+},
+{
+  "name": "Django",
+  "universe": "Django Unchained",
+  "media": "Films",
+  "id": "c748",
+  "wiki": "Django (Django Unchained)"
+},
+{
+  "name": "Edward aux mains d'argent",
+  "universe": "Edward aux mains d'argent",
+  "media": "Films",
+  "id": "c749",
+  "wiki": "Edward Scissorhands"
+},
+{
+  "name": "Vivian Ward",
+  "universe": "Pretty Woman",
+  "media": "Films",
+  "id": "c750",
+  "wiki": "Vivian Ward"
+},
+{
+  "name": "Hiro Nakamura",
+  "universe": "Heroes",
+  "media": "Séries",
+  "id": "c751",
+  "wiki": "Hiro Nakamura"
+},
+{
+  "name": "Vincent Freeman",
+  "universe": "Bienvenue à Gattaca",
+  "media": "Films",
+  "id": "c752",
+  "wiki": "Vincent Freeman"
+},
+{
+  "name": "Michael De Santa",
+  "universe": "Grand Theft Auto V",
+  "media": "Jeux vidéo",
+  "id": "c753",
+  "wiki": "Michael De Santa"
+},
+{
+  "name": "Kevin McCallister",
+  "universe": "Maman, j'ai raté l'avion !",
+  "media": "Films",
+  "id": "c754",
+  "wiki": "Kevin McCallister"
+},
+{
+  "name": "Sheldon Cooper",
+  "universe": "The Big Bang Theory",
+  "media": "Séries",
+  "id": "c755",
+  "wiki": "Sheldon Cooper"
+},
+{
+  "name": "Vecna",
+  "universe": "Stranger Things",
+  "media": "Séries",
+  "id": "c756",
+  "wiki": "Vecna"
+},
+{
+  "name": "Mazikeen",
+  "universe": "Lucifer",
+  "media": "Séries",
+  "id": "c757",
+  "wiki": "Mazikeen"
+},
+{
+  "name": "Eric Northman",
+  "universe": "True Blood",
+  "media": "Séries",
+  "id": "c758",
+  "wiki": "Eric Northman"
+},
+{
+  "name": "Starlight (Annie January)",
+  "universe": "The Boys",
+  "media": "Séries",
+  "id": "c759",
+  "wiki": "Annie January"
+},
+{
+  "name": "Maeve Wiley",
+  "universe": "Sex Education",
+  "media": "Séries",
+  "id": "c760",
+  "wiki": "Maeve Wiley"
+},
+{
+  "name": "Sephiroth",
+  "universe": "Final Fantasy VII",
+  "media": "Jeux vidéo",
+  "id": "c761",
+  "wiki": "Sephiroth"
+},
+{
+  "name": "Jax Teller",
+  "universe": "Sons of Anarchy",
+  "media": "Séries",
+  "id": "c762",
+  "wiki": "Jackson Teller"
+},
+{
+  "name": "Derek Shepherd",
+  "universe": "Grey's Anatomy",
+  "media": "Séries",
+  "id": "c763",
+  "wiki": "Derek Shepherd"
+},
+{
+  "name": "Eric Cartman",
+  "universe": "South Park",
+  "media": "Séries",
+  "id": "c764",
+  "wiki": "Eric Cartman"
+},
+{
+  "name": "Cortana",
+  "universe": "Halo",
+  "media": "Jeux vidéo",
+  "id": "c765",
+  "wiki": "Cortana"
+},
 ];
