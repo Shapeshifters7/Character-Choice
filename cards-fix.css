@@ -152,6 +152,12 @@
     max-height:none;
   }
 
+  .character-card .portrait img{
+    width:100% !important;
+    height:100% !important;
+    object-fit:contain !important;
+  }
+
   .card-record{
     min-height:auto;
     padding:8px 0 4px;
